@@ -1,0 +1,9 @@
+{
+  "token": "YOUR BOT TOKEN",
+  "log": {
+    "level": "INFO",
+    "quiet": false,
+    "color": true,
+    "overwrite": true
+  }
+}
