@@ -28,7 +28,7 @@ static char bot_token[256] = {0};
 /* ─── Hardcode token kamu di sini (GANTI DENGAN TOKEN BARU!) ─── */
 static void load_bot_token(void) {
     snprintf(bot_token, sizeof(bot_token),
-             "MTUyODMyMDkwNDg2NDczMTIzNw.Ga56WY.KjzhCI8LMXb6ojOZIEb3dWaer2R_c0Y_Q-RqJs");
+             "REPLACE WITH YOUR TOKEN");
     fprintf(stderr, "[TOKEN] Loaded (%zu chars)\n", strlen(bot_token));
 }
 
